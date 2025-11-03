@@ -2,14 +2,12 @@
 
 # GERENCIAMENTO DE DEPENDÊNCIAS COM O PACOTE RENV
 
-# Cria um ambiente isolado para o projeto e registra os pacotes instalados.
-# 1. No console R dentro do diretório do projeto, executar: renv::init() Para prosseguir, digite y e pressione Enter.
+# Inicializar, digitar y e Enter (uma vez por projeto): renv::init()
 
-# 2. Instale os pacotes necessários normalmente:O renv irá monitorar essas instalações.
+# Salvar estado atual dos pacotes: renv::snapshot()
 
-# 3. Sempre que atualizar ou instalar pacotes, registre o snapshot dos pacotes usados: renv::snapshot()
+# Restaurar ambiente em outra máquina: renv::restore()
 
-# 4. Restaurar o ambiente em outra máquina ou sessão:renv::restore()
 
 
 # CRIAÇÃO DE PASTAS DE TRABALHO
