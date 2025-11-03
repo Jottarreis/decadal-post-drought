@@ -1,0 +1,1275 @@
+"code","plot","subplot","id","family","genus","species","day","month","year","leaf","period","time","potential"
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",19,9,2025,1,"predawn",1899-12-31 05:04:00,0.24
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",19,9,2025,2,"predawn",1899-12-31 05:06:00,0.25
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",19,9,2025,3,"midday",1899-12-31 12:37:00,1.28
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",19,9,2025,4,"midday",1899-12-31 12:39:00,1.23
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",26,1,2025,1,"predawn",1899-12-31 05:03:00,0.368
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",26,1,2025,2,"predawn",1899-12-31 05:04:00,0.298
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",26,1,2025,3,"midday",1899-12-31 13:29:00,1.265
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",26,1,2025,4,"midday",1899-12-31 13:27:00,1.406
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",25,7,2025,1,"predawn",1899-12-31 05:54:00,0.36
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",25,7,2025,2,"predawn",1899-12-31 05:56:00,0.33
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",25,7,2025,3,"midday",1899-12-31 12:21:00,0.68
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",25,7,2025,4,"midday",1899-12-31 12:22:00,1.12
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,5,2025,1,"predawn",1899-12-31 05:07:00,0.38
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,5,2025,2,"predawn",1899-12-31 05:08:00,0.28
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,5,2025,3,"midday",1899-12-31 13:38:00,0.97
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,5,2025,4,"midday",1899-12-31 13:39:00,0.99
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",21,3,2025,1,"predawn",1899-12-31 04:28:00,0.218
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",21,3,2025,2,"predawn",1899-12-31 04:29:00,0.24
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",21,3,2025,3,"midday",1899-12-31 12:30:00,0.684
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",21,3,2025,4,"midday",1899-12-31 12:30:00,0.608
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,11,2024,1,"predawn",1899-12-31 04:56:00,0.559
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,11,2024,2,"predawn",1899-12-31 04:58:00,0.451
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,11,2024,3,"midday",1899-12-31 13:03:00,2.002
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",22,11,2024,4,"midday",1899-12-31 13:07:00,2.025
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 05:07:00,0.44
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 05:09:00,0.78
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:54:00,0.87
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:55:00,0.98
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:05:00,0.876
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:26:00,0.985
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:29:00,1.125
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:34:00,1.025
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:32:00,0.98
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:33:00,0.92
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:36:00,0.77
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:37:00,0.78
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:33:00,0.3
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:34:00,0.49
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:32:00,0.65
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:34:00,0.74
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:30:00,0.642
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:32:00,0.572
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:18:00,0.569
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:19:00,0.576
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 04:07:00,0.523
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:09:00,0.51
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 12:10:00,1.004
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 12:12:00,0.581
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,1,"predawn",1899-12-31 04:38:00,0.64
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,2,"predawn",1899-12-31 04:40:00,0.88
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,3,"midday",1899-12-31 12:08:00,1.4
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,4,"midday",1899-12-31 12:09:00,1.44
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:58:00,0.36
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 05:00:00,0.6
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:48:00,0.56
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:51:00,1.54
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:09:00,0.485
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:10:00,0.423
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:26:00,0.683
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:27:00,0.726
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:38:00,0.27
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:40:00,0.4
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:32:00,0.46
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:33:00,0.51
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:28:00,0.34
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:29:00,0.34
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:19:00,1.27
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:21:00,1.18
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:26:00,0.326
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:29:00,0.658
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:08:00,0.429
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:09:00,0.377
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 04:18:00,1.367
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:22:00,1.067
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 11:59:00,1.699
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 12:01:00,1.621
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,1,"predawn",1899-12-31 05:09:00,1
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,2,"predawn",1899-12-31 05:09:00,0.71
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,3,"midday",1899-12-31 12:19:00,1.99
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,4,"midday",1899-12-31 12:20:00,1.88
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",19,9,2025,1,"predawn",1899-12-31 05:43:00,0.22
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",19,9,2025,2,"predawn",1899-12-31 05:45:00,0.31
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",19,9,2025,3,"midday",1899-12-31 13:14:00,0.95
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",19,9,2025,4,"midday",1899-12-31 13:15:00,1.11
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",27,1,2025,1,"predawn",1899-12-31 05:29:00,0.377
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",27,1,2025,2,"predawn",1899-12-31 05:30:00,0.278
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",27,1,2025,3,"midday",1899-12-31 12:20:00,0.846
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",27,1,2025,4,"midday",1899-12-31 12:20:00,0.746
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",25,7,2025,1,"predawn",1899-12-31 04:30:00,0.29
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",25,7,2025,2,"predawn",1899-12-31 04:30:00,0.65
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",25,7,2025,3,"midday",1899-12-31 12:43:00,0.58
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",25,7,2025,4,"midday",1899-12-31 12:44:00,0.39
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,5,2025,1,"predawn",1899-12-31 04:48:00,0.38
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,5,2025,2,"predawn",1899-12-31 04:51:00,0.29
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,5,2025,3,"midday",1899-12-31 13:41:00,0.37
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,5,2025,4,"midday",1899-12-31 13:42:00,0.41
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:25:00,0.288
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:26:00,0.294
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:13:00,0.203
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:14:00,2.23
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,11,2024,1,"predawn",1899-12-31 04:10:00,0.351
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,11,2024,2,"predawn",1899-12-31 04:15:00,0.151
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,11,2024,3,"midday",1899-12-31 12:59:00,0.642
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",22,11,2024,4,"midday",1899-12-31 13:00:00,0.671
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 05:07:00,0.5
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 05:08:00,0.37
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 13:44:00,0.96
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 13:48:00,1.03
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,1,"predawn",1899-12-31 04:27:00,0.37
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,2,"predawn",1899-12-31 04:31:00,0.23
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,3,"midday",1899-12-31 13:50:00,1.15
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,4,"midday",1899-12-31 13:51:00,1.38
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,1,"predawn",1899-12-31 04:10:00,0.338
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,2,"predawn",1899-12-31 04:11:00,0.363
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,3,"midday",1899-12-31 12:41:00,0.925
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,4,"midday",1899-12-31 12:42:00,1.256
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 05:22:00,0.44
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 05:23:00,0.31
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 13:30:00,0.48
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 13:31:00,0.52
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 06:02:00,0.21
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 06:04:00,0.29
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 13:13:00,0.19
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 13:14:00,0.25
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,1,"predawn",1899-12-31 04:30:00,0.318
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,2,"predawn",1899-12-31 04:31:00,0.308
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 12:22:00,0.684
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,4,"midday",1899-12-31 12:23:00,0.436
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 04:59:00,0.493
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 05:07:00,0.526
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 13:35:00,1.673
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 13:39:00,1.978
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,1,"predawn",1899-12-31 04:54:00,0.62
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,2,"predawn",1899-12-31 04:55:00,0.78
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,3,"midday",1899-12-31 12:46:00,2.25
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,4,"midday",1899-12-31 12:48:00,1.66
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,1,"predawn",1899-12-31 04:33:00,0.55
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,2,"predawn",1899-12-31 04:35:00,0.98
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,3,"midday",1899-12-31 13:45:00,1.77
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,4,"midday",1899-12-31 13:47:00,1.83
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,1,"predawn",1899-12-31 04:06:00,0.336
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,2,"predawn",1899-12-31 04:08:00,0.319
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,3,"midday",1899-12-31 12:37:00,0.735
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,4,"midday",1899-12-31 12:39:00,0.865
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 05:26:00,0.27
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 05:27:00,0.14
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 13:24:00,0.37
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 13:25:00,0.36
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 05:59:00,0.25
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 06:00:00,0.19
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 13:10:00,0.29
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 13:12:00,0.32
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,1,"predawn",1899-12-31 04:33:00,0.336
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,2,"predawn",1899-12-31 04:34:00,2.88
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 12:31:00,0.492
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,4,"midday",1899-12-31 12:32:00,0.484
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 05:11:00,0.603
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 05:14:00,0.625
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 13:29:00,1.939
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 13:32:00,1.394
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,1,"predawn",1899-12-31 05:02:00,0.36
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,2,"predawn",1899-12-31 05:03:00,0.38
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,3,"midday",1899-12-31 13:11:00,1.13
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,4,"midday",1899-12-31 13:12:00,1.58
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,1,"predawn",1899-12-31 05:58:00,0.428
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,2,"predawn",1899-12-31 05:59:00,0.456
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,3,"midday",1899-12-31 12:43:00,1.465
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,4,"midday",1899-12-31 12:44:00,1.408
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,1,"predawn",1899-12-31 04:22:00,0.57
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,2,"predawn",1899-12-31 04:22:00,0.35
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,3,"midday",1899-12-31 12:34:00,0.85
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,4,"midday",1899-12-31 12:35:00,0.67
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,1,"predawn",1899-12-31 04:45:00,0.39
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,2,"predawn",1899-12-31 04:46:00,0.45
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,3,"midday",1899-12-31 13:35:00,0.89
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,4,"midday",1899-12-31 13:36:00,0.76
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,1,"predawn",1899-12-31 04:23:00,0.326
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,2,"predawn",1899-12-31 04:24:00,0.287
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,3,"midday",1899-12-31 13:15:00,0.207
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,4,"midday",1899-12-31 13:16:00,308
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,1,"predawn",1899-12-31 04:36:00,3.937
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,2,"predawn",1899-12-31 04:40:00,3.877
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,3,"midday",1899-12-31 12:18:00,4.557
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,4,"midday",1899-12-31 12:20:00,4.592
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,1,"predawn",1899-12-31 05:03:00,0.73
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,2,"predawn",1899-12-31 05:04:00,0.79
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,3,"midday",1899-12-31 13:37:00,1.8
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,4,"midday",1899-12-31 13:38:00,1.74
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:56:00,0.46
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:57:00,0.55
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 13:21:00,1.96
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 13:22:00,1.48
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 05:15:00,0.512
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 05:16:00,0.583
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 13:12:00,0.725
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 13:13:00,0.721
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:34:00,0.35
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:35:00,0.62
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:34:00,0.7
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:35:00,0.62
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:26:00,0.24
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:28:00,0.29
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:16:00,1.3
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:17:00,1.37
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:28:00,0.428
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:28:00,0.512
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:00:00,0.572
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:03:00,0.627
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 04:12:00,0.495
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:15:00,0.542
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 12:04:00,1.442
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 12:09:00,2.604
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 06:04:00,2
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 06:06:00,1.97
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 13:00:00,3.52
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 13:02:00,3.54
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,1,"predawn",1899-12-31 05:40:00,0.16
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,2,"predawn",1899-12-31 05:41:00,0.23
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,3,"midday",1899-12-31 13:27:00,1.26
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,4,"midday",1899-12-31 13:28:00,1.53
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,1,"predawn",1899-12-31 05:56:00,0.429
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,2,"predawn",1899-12-31 05:57:00,0.268
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,3,"midday",1899-12-31 13:59:00,0.287
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,4,"midday",1899-12-31 14:00:00,0.236
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,1,"predawn",1899-12-31 04:54:00,0.29
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,2,"predawn",1899-12-31 04:54:00,0.41
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,3,"midday",1899-12-31 13:09:00,0.63
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,4,"midday",1899-12-31 13:10:00,0.62
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,1,"predawn",1899-12-31 04:54:00,0.15
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,2,"predawn",1899-12-31 04:57:00,0.31
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,3,"midday",1899-12-31 13:16:00,0.55
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,4,"midday",1899-12-31 13:17:00,0.52
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:29:00,0.334
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:30:00,0.329
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:11:00,0.197
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:12:00,0.207
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,1,"predawn",1899-12-31 05:50:00,3.702
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,2,"predawn",1899-12-31 05:53:00,4.392
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,3,"midday",1899-12-31 12:11:00,4.971
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,4,"midday",1899-12-31 13:13:00,5.018
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 04:59:00,2.76
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 05:00:00,2.51
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 13:46:00,3.32
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 13:49:00,3.29
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,1,"predawn",1899-12-31 05:48:00,0.2
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,2,"predawn",1899-12-31 05:50:00,0.2
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,3,"midday",1899-12-31 13:23:00,1.62
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,4,"midday",1899-12-31 13:25:00,1.69
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,1,"predawn",1899-12-31 05:52:00,0.268
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,2,"predawn",1899-12-31 05:54:00,0.278
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,3,"midday",1899-12-31 14:01:00,0.213
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",26,1,2025,4,"midday",1899-12-31 14:02:00,0.259
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,1,"predawn",1899-12-31 04:47:00,0.27
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,2,"predawn",1899-12-31 04:49:00,0.32
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,3,"midday",1899-12-31 13:07:00,0.33
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,4,"midday",1899-12-31 13:08:00,0.38
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,1,"predawn",1899-12-31 04:51:00,0.35
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,2,"predawn",1899-12-31 05:01:00,0.22
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,3,"midday",1899-12-31 13:05:00,0.48
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,4,"midday",1899-12-31 13:07:00,0.5
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:31:00,0.219
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:32:00,0.248
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:04:00,0.204
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:05:00,0.256
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,1,"predawn",1899-12-31 05:44:00,4.035
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,2,"predawn",1899-12-31 05:47:00,4.033
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,3,"midday",1899-12-31 11:57:00,4.331
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,4,"midday",1899-12-31 12:00:00,4.491
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 05:59:00,2.5
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 06:00:00,2.5
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 12:53:00,3.19
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 12:55:00,3.17
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,1,"predawn",1899-12-31 04:50:00,0.4
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,2,"predawn",1899-12-31 04:51:00,0.37
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,3,"midday",1899-12-31 13:17:00,1.82
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,4,"midday",1899-12-31 13:19:00,1.93
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,1,"predawn",1899-12-31 06:00:00,0.483
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,2,"predawn",1899-12-31 06:01:00,0.682
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,3,"midday",1899-12-31 12:40:00,1.129
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,4,"midday",1899-12-31 12:41:00,1.325
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,1,"predawn",1899-12-31 04:24:00,0.49
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,2,"predawn",1899-12-31 04:27:00,0.76
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,3,"midday",1899-12-31 12:33:00,0.33
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,4,"midday",1899-12-31 12:33:00,0.68
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,1,"predawn",1899-12-31 04:15:00,0.46
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,2,"predawn",1899-12-31 04:16:00,0.5
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,3,"midday",1899-12-31 12:37:00,0.72
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,4,"midday",1899-12-31 12:38:00,0.49
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,1,"predawn",1899-12-31 05:15:00,0.362
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,2,"predawn",1899-12-31 05:16:00,0.286
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,3,"midday",1899-12-31 12:20:00,0.605
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,4,"midday",1899-12-31 12:21:00,0.598
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,1,"predawn",1899-12-31 04:43:00,4.092
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,2,"predawn",1899-12-31 04:46:00,4.387
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,3,"midday",1899-12-31 12:46:00,4.858
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,4,"midday",1899-12-31 12:49:00,4.739
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,1,"predawn",1899-12-31 04:50:00,0.99
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,2,"predawn",1899-12-31 04:52:00,0.79
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,3,"midday",1899-12-31 12:50:00,2.18
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",17,9,2024,4,"midday",1899-12-31 12:51:00,1.98
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 04:54:00,0.21
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 04:55:00,0.29
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:45:00,1.36
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:46:00,1.47
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,1,"predawn",1899-12-31 05:06:00,0.376
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,2,"predawn",1899-12-31 05:07:00,0.312
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,3,"midday",1899-12-31 13:23:00,1.568
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,4,"midday",1899-12-31 13:25:00,1.586
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 05:51:00,0.29
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 05:53:00,0.49
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 12:17:00,0.57
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 12:18:00,0.51
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 05:03:00,0.25
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 05:04:00,0.45
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 12:42:00,0.6
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 12:43:00,0.3
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,1,"predawn",1899-12-31 04:23:00,0.384
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,2,"predawn",1899-12-31 04:24:00,0.039
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,3,"midday",1899-12-31 12:25:00,0.724
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,4,"midday",1899-12-31 12:26:00,0.726
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,1,"predawn",1899-12-31 06:09:00,1.304
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,2,"predawn",1899-12-31 06:11:00,1.597
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,3,"midday",1899-12-31 13:10:00,2.931
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,4,"midday",1899-12-31 13:12:00,2.872
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,1,"predawn",1899-12-31 05:30:00,0.71
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,2,"predawn",1899-12-31 05:31:00,0.47
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,3,"midday",1899-12-31 12:22:00,2.03
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,4,"midday",1899-12-31 12:23:00,2.22
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,1,"predawn",1899-12-31 04:47:00,0.41
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,2,"predawn",1899-12-31 04:49:00,0.47
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,3,"midday",1899-12-31 13:09:00,1.09
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,4,"midday",1899-12-31 13:10:00,1.38
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,1,"predawn",1899-12-31 06:02:00,0.495
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,2,"predawn",1899-12-31 06:03:00,0.478
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,3,"midday",1899-12-31 12:45:00,1.398
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,4,"midday",1899-12-31 14:47:00,1.315
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,1,"predawn",1899-12-31 04:19:00,0.43
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,2,"predawn",1899-12-31 04:20:00,0.32
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,3,"midday",1899-12-31 12:31:00,0.78
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,4,"midday",1899-12-31 12:32:00,0.75
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,1,"predawn",1899-12-31 04:17:00,0.32
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,2,"predawn",1899-12-31 04:18:00,0.33
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,3,"midday",1899-12-31 12:32:00,0.69
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,4,"midday",1899-12-31 12:34:00,0.79
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,1,"predawn",1899-12-31 05:17:00,0.289
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,2,"predawn",1899-12-31 05:18:00,0.326
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,3,"midday",1899-12-31 12:23:00,0.235
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,4,"midday",1899-12-31 12:24:00,0.365
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,1,"predawn",1899-12-31 05:00:00,3.726
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,2,"predawn",1899-12-31 05:05:00,3.606
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,3,"midday",1899-12-31 11:47:00,4.647
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,4,"midday",1899-12-31 11:50:00,4.178
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,1,"predawn",1899-12-31 05:33:00,0.73
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,2,"predawn",1899-12-31 05:34:00,0.71
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,3,"midday",1899-12-31 12:54:00,1.59
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,4,"midday",1899-12-31 12:55:00,1.98
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 04:58:00,0.18
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 05:00:00,0.25
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:42:00,1.43
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:43:00,1.36
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,1,"predawn",1899-12-31 05:00:00,0.386
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,2,"predawn",1899-12-31 05:02:00,0.335
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,3,"midday",1899-12-31 13:20:00,0.987
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,4,"midday",1899-12-31 13:22:00,1.458
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 05:45:00,0.49
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 05:46:00,0.36
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 12:15:00,0.63
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 12:16:00,0.67
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 04:58:00,0.25
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 04:59:00,0.35
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 14:04:00,1.1
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 14:06:00,1.36
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,1,"predawn",1899-12-31 04:25:00,0.268
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,2,"predawn",1899-12-31 04:26:00,0.216
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,3,"midday",1899-12-31 12:27:00,0.684
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,4,"midday",1899-12-31 12:28:00,0.588
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,1,"predawn",1899-12-31 06:15:00,1.734
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,2,"predawn",1899-12-31 06:23:00,1.204
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,3,"midday",1899-12-31 12:37:00,4.112
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,4,"midday",1899-12-31 12:38:00,4.119
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,1,"predawn",1899-12-31 04:45:00,0.85
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,2,"predawn",1899-12-31 04:46:00,0.63
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,3,"midday",1899-12-31 12:48:00,2.42
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,4,"midday",1899-12-31 12:50:00,2.48
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 05:53:00,0.27
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 05:55:00,0.28
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:40:00,2.18
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:41:00,2.26
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",27,1,2025,1,"predawn",1899-12-31 05:25:00,0.506
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",27,1,2025,2,"predawn",1899-12-31 05:27:00,0.268
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",27,1,2025,3,"midday",1899-12-31 12:17:00,1.178
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",27,1,2025,4,"midday",1899-12-31 12:18:00,1.089
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 04:34:00,0.53
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 04:36:00,0.42
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 13:10:00,0.69
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 13:12:00,0.35
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 06:10:00,0.28
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 06:11:00,0.38
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 14:09:00,0.77
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 14:09:00,0.72
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",20,3,2025,1,"predawn",1899-12-31 04:12:00,0.206
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",20,3,2025,2,"predawn",1899-12-31 04:13:00,0.202
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",20,3,2025,3,"midday",1899-12-31 12:12:00,0.372
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",20,3,2025,4,"midday",1899-12-31 12:13:00,0.321
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,1,"predawn",1899-12-31 05:11:00,4.136
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,2,"predawn",1899-12-31 05:40:00,4.167
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,3,"midday",1899-12-31 12:40:00,4.716
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,4,"midday",1899-12-31 12:42:00,5.192
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",17,9,2024,1,"predawn",1899-12-31 04:18:00,1.49
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",17,9,2024,2,"predawn",1899-12-31 04:19:00,1.59
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",17,9,2024,3,"midday",1899-12-31 12:11:00,2.55
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",17,9,2024,4,"midday",1899-12-31 12:13:00,2.56
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:54:00,0.38
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:54:00,0.32
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 13:26:00,1.89
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 13:27:00,0.83
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:12:00,0.375
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:14:00,0.289
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:35:00,0.725
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:37:00,0.785
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:15:00,0.32
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:16:00,0.44
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:23:00,0.57
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:24:00,0.52
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:35:00,0.33
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:36:00,0.35
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:30:00,0.76
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:31:00,0.81
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:09:00,0.296
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:10:00,0.265
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 12:15:00,0.536
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 12:01:00,0.623
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 04:34:00,0.445
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:37:00,0.567
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 12:22:00,3.508
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 12:24:00,1.371
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 04:11:00,1.5
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 04:12:00,1.7
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 12:19:00,2.98
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 12:21:00,2.69
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,1,"predawn",1899-12-31 04:25:00,0.31
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,2,"predawn",1899-12-31 04:26:00,0.4
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,3,"midday",1899-12-31 12:44:00,1.13
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,4,"midday",1899-12-31 12:47:00,1.32
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,1,"predawn",1899-12-31 05:09:00,0.496
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,2,"predawn",1899-12-31 05:12:00,0.658
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,3,"midday",1899-12-31 13:10:00,0.635
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,4,"midday",1899-12-31 13:11:00,0.765
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,1,"predawn",1899-12-31 05:17:00,0.29
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,2,"predawn",1899-12-31 05:19:00,0.45
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,3,"midday",1899-12-31 12:16:00,0.37
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,4,"midday",1899-12-31 12:17:00,0.43
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,1,"predawn",1899-12-31 05:40:00,0.45
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,2,"predawn",1899-12-31 05:41:00,0.49
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,3,"midday",1899-12-31 12:22:00,1.68
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,4,"midday",1899-12-31 12:25:00,1.56
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,1,"predawn",1899-12-31 06:07:00,0.372
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,2,"predawn",1899-12-31 06:08:00,0.472
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,3,"midday",1899-12-31 13:14:00,0.398
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,4,"midday",1899-12-31 13:14:00,0.298
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,1,"predawn",1899-12-31 04:47:00,0.523
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,2,"predawn",1899-12-31 04:51:00,1.122
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,3,"midday",1899-12-31 13:18:00,1.111
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,4,"midday",1899-12-31 13:51:00,1.39
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,1,"predawn",1899-12-31 04:24:00,1.59
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,2,"predawn",1899-12-31 04:25:00,1.65
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,3,"midday",1899-12-31 12:17:00,2.7
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,4,"midday",1899-12-31 12:19:00,1.79
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",19,9,2025,1,"predawn",1899-12-31 05:20:00,0.34
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",19,9,2025,2,"predawn",1899-12-31 05:21:00,0.26
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",19,9,2025,3,"midday",1899-12-31 12:56:00,1.05
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",19,9,2025,4,"midday",1899-12-31 13:01:00,1.13
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",26,1,2025,1,"predawn",1899-12-31 06:00:00,0.384
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",26,1,2025,2,"predawn",1899-12-31 06:01:00,0.318
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",26,1,2025,3,"midday",1899-12-31 14:05:00,0.247
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",26,1,2025,4,"midday",1899-12-31 14:06:00,0.296
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",25,7,2025,1,"predawn",1899-12-31 04:57:00,0.25
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",25,7,2025,2,"predawn",1899-12-31 05:00:00,0.43
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",25,7,2025,3,"midday",1899-12-31 12:50:00,1.14
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",25,7,2025,4,"midday",1899-12-31 12:52:00,0.77
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,5,2025,1,"predawn",1899-12-31 04:25:00,0.35
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,5,2025,2,"predawn",1899-12-31 04:27:00,0.38
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,5,2025,3,"midday",1899-12-31 14:15:00,0.39
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,5,2025,4,"midday",1899-12-31 14:17:00,0.45
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",21,3,2025,1,"predawn",1899-12-31 05:02:00,0.268
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",21,3,2025,2,"predawn",1899-12-31 05:03:00,0.296
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",21,3,2025,3,"midday",1899-12-31 13:08:00,0.576
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",21,3,2025,4,"midday",1899-12-31 13:09:00,0.69
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,11,2024,1,"predawn",1899-12-31 04:20:00,0.24
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,11,2024,2,"predawn",1899-12-31 04:23:00,0.197
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,11,2024,3,"midday",1899-12-31 12:22:00,0.665
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",22,11,2024,4,"midday",1899-12-31 12:27:00,0.738
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,1,"predawn",1899-12-31 05:17:00,0.19
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,2,"predawn",1899-12-31 05:18:00,0.25
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,3,"midday",1899-12-31 12:53:00,1
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,4,"midday",1899-12-31 12:55:00,1.77
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,1,"predawn",1899-12-31 06:04:00,0.489
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,2,"predawn",1899-12-31 06:05:00,0.446
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,3,"midday",1899-12-31 14:03:00,0.334
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,4,"midday",1899-12-31 14:04:00,0.283
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 04:51:00,0.48
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 04:52:00,0.43
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 12:55:00,0.44
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 12:55:00,0.37
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 04:21:00,0.32
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 04:22:00,0.27
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 14:11:00,1.04
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 14:13:00,0.75
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,1,"predawn",1899-12-31 05:00:00,0.326
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,2,"predawn",1899-12-31 05:01:00,0.284
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 13:06:00,0.604
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,4,"midday",1899-12-31 13:07:00,0.636
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 04:16:00,0.572
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 04:20:00,0.361
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 12:29:00,1.422
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 12:31:00,1.46
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,1,"predawn",1899-12-31 04:28:00,0.54
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,2,"predawn",1899-12-31 04:30:00,0.49
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,3,"midday",1899-12-31 12:23:00,1.47
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,4,"midday",1899-12-31 12:24:00,1.29
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,1,"predawn",1899-12-31 05:57:00,0.53
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,2,"predawn",1899-12-31 05:59:00,0.61
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",27,1,2025,1,"predawn",1899-12-31 05:31:00,0.635
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",27,1,2025,2,"predawn",1899-12-31 05:32:00,0.486
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",27,1,2025,3,"midday",1899-12-31 12:21:00,0.789
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",27,1,2025,4,"midday",1899-12-31 12:22:00,0.692
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 04:32:00,0.32
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 04:33:00,0.36
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 12:45:00,0.56
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 12:56:00,1.58
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 04:09:00,0.28
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 04:13:00,0.75
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 13:28:00,0.63
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 13:29:00,0.45
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,3,2025,1,"predawn",1899-12-31 05:56:00,0.318
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,3,2025,2,"predawn",1899-12-31 05:57:00,0.356
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 13:47:00,0.348
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,3,2025,4,"midday",1899-12-31 13:47:00,0.286
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 05:20:00,0.247
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 05:21:00,0.258
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 12:17:00,2.101
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 12:19:00,1.73
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",12,9,2024,1,"predawn",1899-12-31 05:48:00,0.75
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",12,9,2024,2,"predawn",1899-12-31 05:50:00,0.52
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",12,9,2024,3,"midday",1899-12-31 12:58:00,1.28
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",12,9,2024,4,"midday",1899-12-31 12:59:00,1.23
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,1,"predawn",1899-12-31 04:21:00,0.85
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,2,"predawn",1899-12-31 04:24:00,1.39
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,3,"midday",1899-12-31 13:15:00,2.09
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,4,"midday",1899-12-31 13:17:00,2.37
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,1,"predawn",1899-12-31 04:13:00,0.445
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,2,"predawn",1899-12-31 04:15:00,0.532
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,3,"midday",1899-12-31 12:44:00,1.128
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,4,"midday",1899-12-31 12:46:00,1.367
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,1,"predawn",1899-12-31 05:27:00,0.87
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,2,"predawn",1899-12-31 05:29:00,1.1
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,3,"midday",1899-12-31 13:26:00,1.22
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,4,"midday",1899-12-31 13:29:00,1.97
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,1,"predawn",1899-12-31 06:04:00,0.33
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,2,"predawn",1899-12-31 06:07:00,0.46
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,3,"midday",1899-12-31 13:31:00,1.94
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,4,"midday",1899-12-31 13:33:00,2.11
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,1,"predawn",1899-12-31 05:04:00,0.298
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,2,"predawn",1899-12-31 05:05:00,0.302
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,3,"midday",1899-12-31 13:19:00,0.968
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,4,"midday",1899-12-31 13:21:00,1.114
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,1,"predawn",1899-12-31 05:30:00,0.308
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,2,"predawn",1899-12-31 05:16:00,0.589
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,3,"midday",1899-12-31 13:24:00,2.342
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,4,"midday",1899-12-31 13:27:00,2.568
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,1,"predawn",1899-12-31 04:17:00,0.43
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,2,"predawn",1899-12-31 04:19:00,0.28
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,3,"midday",1899-12-31 13:09:00,0.93
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,4,"midday",1899-12-31 13:10:00,1.1
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,1,"predawn",1899-12-31 05:27:00,0.786
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,2,"predawn",1899-12-31 05:30:00,0.698
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,3,"midday",1899-12-31 13:06:00,0.812
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,4,"midday",1899-12-31 13:08:00,0.789
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,1,"predawn",1899-12-31 05:12:00,0.28
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,2,"predawn",1899-12-31 05:13:00,0.42
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,3,"midday",1899-12-31 12:19:00,0.61
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,4,"midday",1899-12-31 12:20:00,0.59
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,1,"predawn",1899-12-31 05:59:00,0.53
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,2,"predawn",1899-12-31 06:00:00,0.62
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,3,"midday",1899-12-31 12:50:00,0.63
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,4,"midday",1899-12-31 12:52:00,0.91
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,1,"predawn",1899-12-31 05:58:00,0.589
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,2,"predawn",1899-12-31 06:00:00,0.483
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,3,"midday",1899-12-31 13:44:00,0.264
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,4,"midday",1899-12-31 13:45:00,0.368
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,1,"predawn",1899-12-31 04:59:00,1.058
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,2,"predawn",1899-12-31 05:03:00,0.68
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,3,"midday",1899-12-31 12:27:00,1.745
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,4,"midday",1899-12-31 12:28:00,4.07
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",13,9,2024,1,"predawn",1899-12-31 05:27:00,3.21
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",13,9,2024,2,"predawn",1899-12-31 05:28:00,2.95
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",13,9,2024,3,"midday",1899-12-31 13:59:00,2.32
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",13,9,2024,4,"midday",1899-12-31 14:00:00,2.75
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,1,"predawn",1899-12-31 04:43:00,0.59
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,2,"predawn",1899-12-31 04:44:00,0.46
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,3,"midday",1899-12-31 13:05:00,0.98
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,9,2025,4,"midday",1899-12-31 13:07:00,0.63
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,1,"predawn",1899-12-31 04:40:00,0.285
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,2,"predawn",1899-12-31 04:41:00,0.325
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,3,"midday",1899-12-31 12:54:00,0.674
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",25,1,2025,4,"midday",1899-12-31 12:56:00,0.952
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,1,"predawn",1899-12-31 05:43:00,0.34
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,2,"predawn",1899-12-31 05:44:00,0.37
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,3,"midday",1899-12-31 12:45:00,0.65
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",26,7,2025,4,"midday",1899-12-31 12:46:00,0.89
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,1,"predawn",1899-12-31 05:43:00,0.2
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,2,"predawn",1899-12-31 05:44:00,0.31
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,3,"midday",1899-12-31 12:48:00,1.16
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,5,2025,4,"midday",1899-12-31 12:49:00,1.45
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,1,"predawn",1899-12-31 04:01:00,0.469
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,2,"predawn",1899-12-31 04:03:00,0.389
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,3,"midday",1899-12-31 12:26:00,0.478
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",20,3,2025,4,"midday",1899-12-31 12:27:00,0.687
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,1,"predawn",1899-12-31 04:41:00,0.449
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,2,"predawn",1899-12-31 04:43:00,0.356
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,3,"midday",1899-12-31 12:17:00,0.713
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",23,11,2024,4,"midday",1899-12-31 12:21:00,1.604
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",18,9,2024,1,"predawn",1899-12-31 04:58:00,1.75
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",18,9,2024,2,"predawn",1899-12-31 04:59:00,1.85
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",18,9,2024,3,"midday",1899-12-31 12:36:00,4.39
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",18,9,2024,4,"midday",1899-12-31 12:37:00,4.17
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 04:28:00,0.24
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 04:32:00,0.35
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:27:00,1.27
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:28:00,1.63
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,1,"predawn",1899-12-31 04:34:00,0.432
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,2,"predawn",1899-12-31 04:36:00,0.369
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,3,"midday",1899-12-31 13:08:00,1.156
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,4,"midday",1899-12-31 13:09:00,1.135
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 05:34:00,0.45
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 05:36:00,0.36
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 13:00:00,0.65
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 13:01:00,0.66
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 04:37:00,0.43
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 04:38:00,0.35
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 12:55:00,0.63
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 12:56:00,0.68
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,1,"predawn",1899-12-31 04:07:00,0.314
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,2,"predawn",1899-12-31 04:08:00,0.324
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,3,"midday",1899-12-31 12:07:00,0.712
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,4,"midday",1899-12-31 12:08:00,0.764
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,1,"predawn",1899-12-31 05:14:00,1.284
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",24,11,2024,2,"predawn",1899-12-31 05:20:00,1.202
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",23,11,2024,3,"midday",1899-12-31 12:38:00,4.243
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",23,11,2024,4,"midday",1899-12-31 12:43:00,4.475
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,1,"predawn",1899-12-31 04:52:00,3.71
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,2,"predawn",1899-12-31 04:54:00,3.71
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,3,"midday",1899-12-31 12:43:00,4.27
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,4,"midday",1899-12-31 12:47:00,4.15
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,1,"predawn",1899-12-31 04:09:00,0.41
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,2,"predawn",1899-12-31 04:10:00,0.46
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,3,"midday",1899-12-31 13:41:00,0.9
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,4,"midday",1899-12-31 13:42:00,1.05
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,1,"predawn",1899-12-31 03:49:00,0.306
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,2,"predawn",1899-12-31 03:51:00,0.326
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,3,"midday",1899-12-31 12:24:00,0.856
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,1,2025,4,"midday",1899-12-31 12:25:00,0.946
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,1,"predawn",1899-12-31 05:17:00,0.3
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,2,"predawn",1899-12-31 05:17:00,0.31
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,3,"midday",1899-12-31 13:19:00,3.25
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,4,"midday",1899-12-31 13:22:00,2.26
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,1,"predawn",1899-12-31 05:13:00,0.15
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,2,"predawn",1899-12-31 05:14:00,0.13
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,3,"midday",1899-12-31 12:58:00,0.59
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,4,"midday",1899-12-31 12:59:00,0.47
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,1,"predawn",1899-12-31 04:09:00,0.268
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,2,"predawn",1899-12-31 04:10:00,2.74
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,3,"midday",1899-12-31 12:09:00,0.508
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",21,3,2025,4,"midday",1899-12-31 12:10:00,0.628
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,1,"predawn",1899-12-31 04:47:00,0.695
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,2,"predawn",1899-12-31 04:53:00,0.741
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,3,"midday",1899-12-31 13:18:00,1.471
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,4,"midday",1899-12-31 13:20:00,2.872
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,1,"predawn",1899-12-31 05:03:00,0.57
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,2,"predawn",1899-12-31 05:04:00,0.86
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,3,"midday",1899-12-31 12:40:00,2.91
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,4,"midday",1899-12-31 12:42:00,2.01
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",19,9,2025,1,"predawn",1899-12-31 05:36:00,0.36
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",19,9,2025,2,"predawn",1899-12-31 05:39:00,0.37
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",19,9,2025,3,"midday",1899-12-31 12:29:00,0.83
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",19,9,2025,4,"midday",1899-12-31 12:03:00,0.82
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",27,1,2025,1,"predawn",1899-12-31 05:08:00,0.426
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",27,1,2025,2,"predawn",1899-12-31 05:09:00,0.524
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",27,1,2025,3,"midday",1899-12-31 12:00:00,1.265
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",27,1,2025,4,"midday",1899-12-31 12:02:00,1.125
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,7,2025,1,"predawn",1899-12-31 04:44:00,0.44
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,7,2025,2,"predawn",1899-12-31 04:45:00,0.53
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,7,2025,3,"midday",1899-12-31 12:06:00,0.43
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,7,2025,4,"midday",1899-12-31 12:07:00,0.7
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",22,5,2025,1,"predawn",1899-12-31 05:17:00,0.37
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",22,5,2025,2,"predawn",1899-12-31 05:18:00,0.29
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",22,5,2025,3,"midday",1899-12-31 12:50:00,0.38
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",22,5,2025,4,"midday",1899-12-31 12:52:00,0.49
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 03:58:00,0.489
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 03:59:00,0.512
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 12:38:00,0.423
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 12:39:00,0.345
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",24,11,2024,1,"predawn",1899-12-31 04:49:00,0.863
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",24,11,2024,2,"predawn",1899-12-31 04:52:00,0.874
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",24,11,2024,3,"midday",1899-12-31 12:03:00,3.482
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",24,11,2024,4,"midday",1899-12-31 12:05:00,2.609
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,1,"predawn",1899-12-31 05:07:00,0.21
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,2,"predawn",1899-12-31 05:08:00,0.12
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,3,"midday",1899-12-31 12:49:00,0.87
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,4,"midday",1899-12-31 12:05:00,1.79
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,1,"predawn",1899-12-31 05:30:00,0.268
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,2,"predawn",1899-12-31 05:33:00,0.365
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,3,"midday",1899-12-31 13:51:00,0.465
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,4,"midday",1899-12-31 13:52:00,0.369
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,1,"predawn",1899-12-31 05:06:00,0.37
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,2,"predawn",1899-12-31 05:08:00,0.75
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,3,"midday",1899-12-31 12:39:00,0.78
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,4,"midday",1899-12-31 12:40:00,0.45
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,1,"predawn",1899-12-31 04:27:00,0.3
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,2,"predawn",1899-12-31 04:29:00,0.34
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,3,"midday",1899-12-31 13:00:00,0.38
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,4,"midday",1899-12-31 13:03:00,0.78
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,1,"predawn",1899-12-31 04:12:00,0.266
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,2,"predawn",1899-12-31 04:12:00,0.26
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,3,"midday",1899-12-31 12:05:00,0.562
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,4,"midday",1899-12-31 12:06:00,0.704
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,1,"predawn",1899-12-31 04:01:00,0.147
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,2,"predawn",1899-12-31 04:04:00,0.335
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,3,"midday",1899-12-31 12:11:00,0.781
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,4,"midday",1899-12-31 12:12:00,0.786
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,1,"predawn",1899-12-31 04:35:00,0.32
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,2,"predawn",1899-12-31 04:36:00,0.66
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,3,"midday",1899-12-31 12:29:00,0.91
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,4,"midday",1899-12-31 12:30:00,1.7
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,1,"predawn",1899-12-31 04:44:00,0.41
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,2,"predawn",1899-12-31 04:45:00,0.39
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,3,"midday",1899-12-31 12:59:00,1.08
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,4,"midday",1900-02-19 13:00:00,1.55
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,1,"predawn",1899-12-31 05:48:00,0.408
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,2,"predawn",1899-12-31 05:49:00,0.386
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,3,"midday",1899-12-31 12:28:00,1.263
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,4,"midday",1899-12-31 12:29:00,1.178
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,1,"predawn",1899-12-31 04:09:00,0.44
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,2,"predawn",1899-12-31 04:10:00,0.44
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,3,"midday",1899-12-31 12:25:00,0.62
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,4,"midday",1899-12-31 12:26:00,0.84
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,1,"predawn",1899-12-31 04:05:00,0.28
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,2,"predawn",1899-12-31 04:07:00,0.36
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,3,"midday",1899-12-31 13:18:00,0.72
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,4,"midday",1899-12-31 13:20:00,0.9
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,1,"predawn",1899-12-31 04:38:00,0.368
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,2,"predawn",1899-12-31 04:40:00,0.434
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,3,"midday",1899-12-31 12:29:00,0.314
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,4,"midday",1899-12-31 12:30:00,0.532
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,1,"predawn",1899-12-31 04:17:00,4.7
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,2,"predawn",1899-12-31 04:19:00,4.684
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,3,"midday",1899-12-31 12:05:00,5.013
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,4,"midday",1899-12-31 12:10:00,5.096
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,1,"predawn",1899-12-31 04:51:00,0.45
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,2,"predawn",1899-12-31 04:52:00,0.48
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,3,"midday",1899-12-31 12:22:00,1.5
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,9,2025,4,"midday",1899-12-31 12:23:00,2.45
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,1,2025,1,"predawn",1899-12-31 03:41:00,0.795
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,1,2025,2,"predawn",1899-12-31 03:43:00,0.632
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,1,2025,3,"midday",1899-12-31 12:05:00,0.745
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,1,2025,4,"midday",1899-12-31 12:08:00,0.682
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,7,2025,1,"predawn",1899-12-31 05:45:00,0.28
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,7,2025,2,"predawn",1899-12-31 05:47:00,0.41
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,7,2025,3,"midday",1899-12-31 12:38:00,0.58
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",26,7,2025,4,"midday",1899-12-31 12:39:00,0.47
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,5,2025,1,"predawn",1899-12-31 05:46:00,0.22
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,5,2025,2,"predawn",1899-12-31 05:47:00,0.33
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,5,2025,3,"midday",1899-12-31 12:37:00,0.8
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,5,2025,4,"midday",1899-12-31 12:39:00,1.05
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,1,"predawn",1899-12-31 04:41:00,0.325
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,2,"predawn",1899-12-31 04:42:00,0.386
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,3,"midday",1899-12-31 12:31:00,0.663
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,4,"midday",1899-12-31 12:32:00,0.632
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,11,2024,1,"predawn",1899-12-31 05:07:00,0.836
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,11,2024,2,"predawn",1899-12-31 05:10:00,0.908
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,11,2024,3,"midday",1899-12-31 12:40:00,1.452
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",23,11,2024,4,"midday",1899-12-31 12:41:00,2.287
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,1,"predawn",1899-12-31 05:11:00,0.18
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,2,"predawn",1899-12-31 05:13:00,0.22
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,3,"midday",1899-12-31 12:51:00,0.85
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",19,9,2025,4,"midday",1899-12-31 12:52:00,1.02
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,1,"predawn",1899-12-31 05:34:00,0.295
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,2,"predawn",1899-12-31 05:36:00,0.268
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,3,"midday",1899-12-31 13:49:00,0.206
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,4,"midday",1899-12-31 13:50:00,0.265
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 05:11:00,0.59
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 05:11:00,0.31
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 12:41:00,0.43
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 12:42:00,0.46
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 04:01:00,0.4
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 04:02:00,0.44
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 13:24:00,0.53
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 13:26:00,0.48
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,1,"predawn",1899-12-31 04:13:00,0.198
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,2,"predawn",1899-12-31 04:14:00,0.214
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 12:16:00,0.864
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,4,"midday",1899-12-31 12:17:00,0.946
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 03:56:00,0.142
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 04:00:00,0.475
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 12:04:00,1.008
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 12:05:00,1.187
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,1,"predawn",1899-12-31 04:32:00,0.7
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,2,"predawn",1899-12-31 04:33:00,0.4
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,3,"midday",1899-12-31 12:24:00,1.77
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",17,9,2024,4,"midday",1899-12-31 12:26:00,1.05
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,1,"predawn",1899-12-31 04:06:00,0.13
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,2,"predawn",1899-12-31 04:07:00,0.19
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,3,"midday",1899-12-31 13:29:00,1.13
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",20,9,2025,4,"midday",1899-12-31 13:33:00,1.35
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,1,"predawn",1899-12-31 03:43:00,0.426
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,2,"predawn",1899-12-31 03:47:00,0.689
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,3,"midday",1899-12-31 12:16:00,0.682
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",26,1,2025,4,"midday",1899-12-31 12:18:00,0.768
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,1,"predawn",1899-12-31 05:19:00,0.29
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,2,"predawn",1899-12-31 05:22:00,0.28
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,3,"midday",1899-12-31 13:17:00,0.56
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",25,7,2025,4,"midday",1899-12-31 13:18:00,0.67
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,1,"predawn",1899-12-31 05:19:00,0.2
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,2,"predawn",1899-12-31 05:02:00,0.22
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,3,"midday",1899-12-31 13:21:00,0.48
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,5,2025,4,"midday",1899-12-31 13:23:00,0.62
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,1,"predawn",1899-12-31 04:15:00,0.216
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,2,"predawn",1899-12-31 04:16:00,0.324
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,3,"midday",1899-12-31 12:12:00,0.748
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",21,3,2025,4,"midday",1899-12-31 12:15:00,1.864
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,1,"predawn",1899-12-31 04:38:00,0.576
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,2,"predawn",1899-12-31 04:41:00,0.456
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,3,"midday",1899-12-31 13:14:00,1.126
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",22,11,2024,4,"midday",1899-12-31 13:16:00,1.36
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:38:00,0.38
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:39:00,0.51
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:57:00,0.78
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:58:00,1.53
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:47:00,0.458
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:50:00,0.428
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:50:00,0.765
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:52:00,0.624
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:48:00,0.56
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:49:00,0.36
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:47:00,0.68
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:48:00,0.7
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:49:00,0.42
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:05:00,0.27
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:44:00,1.49
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:45:00,1.22
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 04:46:00,0.402
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 04:47:00,0.435
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 12:40:00,0.436
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 12:41:00,0.316
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 04:30:00,1.043
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:32:00,1.016
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 12:34:00,1.098
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 12:37:00,1.12
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 05:51:00,3.7
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 05:53:00,3.72
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 13:08:00,4.78
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 13:09:00,4.53
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,1,"predawn",1899-12-31 04:04:00,0.18
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,2,"predawn",1899-12-31 04:05:00,0.24
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,3,"midday",1899-12-31 12:19:00,0.65
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,4,"midday",1899-12-31 12:20:00,0.53
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,1,"predawn",1899-12-31 05:49:00,0.439
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,2,"predawn",1899-12-31 05:50:00,0.525
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,3,"midday",1899-12-31 13:27:00,0.386
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,4,"midday",1899-12-31 13:29:00,0.324
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,1,"predawn",1899-12-31 05:08:00,0.57
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,2,"predawn",1899-12-31 05:11:00,0.35
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,3,"midday",1899-12-31 12:14:00,0.36
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,4,"midday",1899-12-31 12:15:00,0.39
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,1,"predawn",1899-12-31 05:51:00,0.25
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,2,"predawn",1899-12-31 05:52:00,0.42
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,3,"midday",1899-12-31 12:40:00,0.58
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,4,"midday",1899-12-31 12:42:00,0.65
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,1,"predawn",1899-12-31 04:43:00,0.364
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,2,"predawn",1899-12-31 04:44:00,0.368
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,3,"midday",1899-12-31 12:55:00,0.968
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,4,"midday",1899-12-31 12:57:00,1.108
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,1,"predawn",1899-12-31 05:26:00,0.683
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,2,"predawn",1899-12-31 05:29:00,0.87
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,3,"midday",1899-12-31 12:46:00,0.528
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,4,"midday",1899-12-31 12:47:00,1.035
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",18,9,2024,1,"predawn",1899-12-31 06:07:00,0.45
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",18,9,2024,2,"predawn",1899-12-31 06:09:00,0.85
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",18,9,2024,3,"midday",1899-12-31 13:00:00,1.19
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",18,9,2024,4,"midday",1899-12-31 13:01:00,1.6
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",19,9,2025,1,"predawn",1899-12-31 05:34:00,0.13
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",19,9,2025,2,"predawn",1899-12-31 05:35:00,0.14
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",19,9,2025,3,"midday",1899-12-31 13:03:00,1.44
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",19,9,2025,4,"midday",1899-12-31 13:07:00,1.47
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",27,1,2025,1,"predawn",1899-12-31 05:05:00,0.268
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",27,1,2025,2,"predawn",1899-12-31 05:06:00,0.337
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",27,1,2025,3,"midday",1899-12-31 12:03:00,0.895
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",27,1,2025,4,"midday",1899-12-31 12:05:00,0.964
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,1,"predawn",1899-12-31 04:14:00,0.5
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,2,"predawn",1899-12-31 04:14:00,0.65
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,3,"midday",1899-12-31 12:28:00,0.63
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",25,7,2025,4,"midday",1899-12-31 12:29:00,0.51
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,1,"predawn",1899-12-31 03:57:00,0.6
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,2,"predawn",1899-12-31 03:58:00,0.33
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,3,"midday",1899-12-31 12:24:00,0.35
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,5,2025,4,"midday",1899-12-31 12:26:00,0.37
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,1,"predawn",1899-12-31 04:52:00,0.204
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,2,"predawn",1899-12-31 04:53:00,0.206
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,3,"midday",1899-12-31 13:23:00,0.236
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",20,3,2025,4,"midday",1899-12-31 13:24:00,0.216
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,1,"predawn",1899-12-31 04:06:00,0.261
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,2,"predawn",1899-12-31 04:10:00,0.476
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,3,"midday",1899-12-31 11:54:00,0.523
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",22,11,2024,4,"midday",1899-12-31 11:58:00,0.891
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,1,"predawn",1899-12-31 05:11:00,0.41
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,2,"predawn",1899-12-31 05:13:00,0.37
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,3,"midday",1899-12-31 13:10:00,2.42
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",18,9,2024,4,"midday",1899-12-31 13:11:00,1.78
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,1,"predawn",1899-12-31 05:29:00,0.24
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,2,"predawn",1899-12-31 05:31:00,0.17
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,3,"midday",1899-12-31 13:20:00,1.35
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",19,9,2025,4,"midday",1899-12-31 13:22:00,1.38
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 05:24:00,0.375
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 05:25:00,0.24
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 13:47:00,0.264
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 13:48:00,0.21
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,1,"predawn",1899-12-31 04:41:00,0.41
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,2,"predawn",1899-12-31 04:42:00,0.48
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,3,"midday",1899-12-31 13:05:00,0.58
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",25,7,2025,4,"midday",1899-12-31 13:06:00,0.72
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,1,"predawn",1899-12-31 03:05:00,0.34
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,2,"predawn",1899-12-31 03:53:00,0.24
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,3,"midday",1899-12-31 12:44:00,0.57
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",22,5,2025,4,"midday",1899-12-31 12:47:00,0.64
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:02:00,0.215
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:03:00,0.282
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 12:34:00,0.189
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 12:37:00,0.234
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,1,"predawn",1899-12-31 04:29:00,4.641
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,2,"predawn",1899-12-31 04:32:00,4.425
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,3,"midday",1899-12-31 12:23:00,4.823
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",24,11,2024,4,"midday",1899-12-31 12:27:00,4.91
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",18,9,2024,1,"predawn",1899-12-31 05:14:00,4.05
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",18,9,2024,2,"predawn",1899-12-31 05:17:00,4.15
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",18,9,2024,3,"midday",1899-12-31 13:03:00,4.88
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",18,9,2024,4,"midday",1899-12-31 13:05:00,4.94
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 04:38:00,0.33
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 04:39:00,0.38
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:21:00,2.05
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:24:00,1.96
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,1,"predawn",1899-12-31 04:41:00,0.286
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,2,"predawn",1899-12-31 04:43:00,0.432
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,3,"midday",1899-12-31 13:05:00,1.089
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,4,"midday",1899-12-31 13:06:00,1.036
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 05:41:00,0.37
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 05:42:00,0.45
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 12:09:00,0.68
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 12:10:00,0.98
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 04:34:00,0.4
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 04:35:00,0.3
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 12:20:00,0.59
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 12:22:00,0.83
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,1,"predawn",1899-12-31 04:45:00,0.294
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,2,"predawn",1899-12-31 04:45:00,0.368
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,3,"midday",1899-12-31 12:58:00,0.706
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,4,"midday",1899-12-31 12:59:00,0.794
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,1,"predawn",1899-12-31 05:55:00,0.475
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,2,"predawn",1899-12-31 05:59:00,0.576
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,3,"midday",1899-12-31 12:54:00,2.587
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,4,"midday",1899-12-31 12:56:00,3.067
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,1,"predawn",1899-12-31 05:55:00,3.59
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,2,"predawn",1899-12-31 05:57:00,3.49
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,3,"midday",1899-12-31 13:17:00,3.81
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",18,9,2024,4,"midday",1899-12-31 13:18:00,3.66
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,1,"predawn",1899-12-31 04:35:00,0.75
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,2,"predawn",1899-12-31 04:37:00,0.49
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,3,"midday",1899-12-31 13:03:00,0.94
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",19,9,2025,4,"midday",1899-12-31 13:04:00,1.33
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,1,"predawn",1899-12-31 05:42:00,0.399
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,2,"predawn",1899-12-31 05:43:00,0.493
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,3,"midday",1899-12-31 12:31:00,1.165
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",27,1,2025,4,"midday",1899-12-31 12:33:00,1.205
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,1,"predawn",1899-12-31 04:16:00,0.35
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,2,"predawn",1899-12-31 04:17:00,0.54
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,3,"midday",1899-12-31 12:23:00,0.72
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",25,7,2025,4,"midday",1899-12-31 12:24:00,1.29
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,1,"predawn",1899-12-31 03:44:00,0.35
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,2,"predawn",1899-12-31 03:54:00,0.26
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,3,"midday",1899-12-31 12:28:00,0.73
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",22,5,2025,4,"midday",1899-12-31 12:29:00,1.023
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,1,"predawn",1899-12-31 05:05:00,0.327
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,2,"predawn",1899-12-31 05:06:00,0.219
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,3,"midday",1899-12-31 13:25:00,0.274
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",20,3,2025,4,"midday",1899-12-31 13:26:00,0.29
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,1,"predawn",1899-12-31 04:13:00,1.52
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,2,"predawn",1899-12-31 04:16:00,3.52
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,3,"midday",1899-12-31 12:33:00,5.041
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",24,11,2024,4,"midday",1899-12-31 12:34:00,4.688
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,1,"predawn",1899-12-31 06:02:00,3.38
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,2,"predawn",1899-12-31 06:04:00,3.53
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,3,"midday",1899-12-31 13:20:00,3.81
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",18,9,2024,4,"midday",1899-12-31 13:24:00,3.88
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",20,9,2025,1,"predawn",1899-12-31 04:11:00,0.2
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",20,9,2025,2,"predawn",1899-12-31 04:16:00,0.36
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",20,9,2025,3,"midday",1899-12-31 13:35:00,1.33
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",20,9,2025,4,"midday",1899-12-31 13:37:00,1.48
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",26,1,2025,1,"predawn",1899-12-31 03:39:00,0.389
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",26,1,2025,2,"predawn",1899-12-31 03:41:00,0.416
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",26,1,2025,3,"midday",1899-12-31 12:27:00,0.365
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",26,1,2025,4,"midday",1899-12-31 12:29:00,0.389
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",25,7,2025,1,"predawn",1899-12-31 05:15:00,0.45
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",25,7,2025,2,"predawn",1899-12-31 05:15:00,0.54
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",25,7,2025,3,"midday",1899-12-31 13:15:00,0.69
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",25,7,2025,4,"midday",1899-12-31 13:16:00,0.76
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,5,2025,1,"predawn",1899-12-31 05:27:00,0.46
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,5,2025,2,"predawn",1899-12-31 06:14:00,0.38
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,5,2025,3,"midday",1899-12-31 13:52:00,0.45
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,5,2025,4,"midday",1899-12-31 13:55:00,0.23
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",21,3,2025,1,"predawn",1899-12-31 04:46:00,0.568
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",21,3,2025,2,"predawn",1899-12-31 04:47:00,0.584
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",21,3,2025,3,"midday",1899-12-31 12:45:00,0.774
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",21,3,2025,4,"midday",1899-12-31 12:46:00,0.658
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,11,2024,1,"predawn",1899-12-31 04:27:00,0.422
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,11,2024,2,"predawn",1899-12-31 04:32:00,0.337
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,11,2024,3,"midday",1899-12-31 13:45:00,1.84
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",22,11,2024,4,"midday",1899-12-31 13:59:00,1.202
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:49:00,0.2
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:50:00,0.32
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:27:00,0.83
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:28:00,1.59
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 03:48:00,0.621
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 03:55:00,0.563
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:14:00,0.628
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:15:00,0.648
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:27:00,0.25
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:28:00,0.29
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:30:00,0.58
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:31:00,0.56
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:18:00,0.21
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:20:00,0.27
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:14:00,1.48
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:15:00,0.45
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:40:00,0.513
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:40:00,0.528
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:27:00,0.442
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:28:00,0.468
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 03:47:00,0.679
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 03:49:00,0.671
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 11:38:00,1.381
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 11:39:00,1.727
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,1,"predawn",1899-12-31 05:37:00,1.32
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,2,"predawn",1899-12-31 05:38:00,0.75
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,3,"midday",1899-12-31 12:29:00,4.63
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",18,9,2024,4,"midday",1899-12-31 12:30:00,4.7
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 05:03:00,0.48
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 05:04:00,0.43
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:03:00,0.68
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:32:00,0.73
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 03:45:00,0.689
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 03:46:00,0.865
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:10:00,0.687
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:12:00,0.986
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:24:00,0.26
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:25:00,0.26
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:25:00,0.92
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:26:00,0.6
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:15:00,0.14
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:17:00,0.26
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 11:58:00,0.93
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:02:00,0.98
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:42:00,0.632
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:43:00,0.435
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:33:00,0.588
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:33:00,0.498
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 03:50:00,1.09
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 03:55:00,0.405
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 11:53:00,1.048
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 11:54:00,1.469
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,1,"predawn",1899-12-31 04:02:00,0.25
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,2,"predawn",1899-12-31 04:03:00,0.19
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,3,"midday",1899-12-31 12:15:00,1.34
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,4,"midday",1899-12-31 12:16:00,1.69
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,1,"predawn",1899-12-31 05:44:00,0.428
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,2,"predawn",1899-12-31 05:46:00,0.346
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,3,"midday",1899-12-31 13:25:00,0.411
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,4,"midday",1899-12-31 13:26:00,0.386
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,1,"predawn",1899-12-31 05:02:00,0.36
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,2,"predawn",1899-12-31 05:03:00,0.43
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,3,"midday",1899-12-31 12:12:00,0.78
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,4,"midday",1899-12-31 12:13:00,0.65
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,1,"predawn",1899-12-31 05:13:00,0.33
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,2,"predawn",1899-12-31 05:14:00,0.24
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,3,"midday",1899-12-31 12:03:00,0.68
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,4,"midday",1899-12-31 12:04:00,1.68
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,1,"predawn",1899-12-31 04:48:00,0.266
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,2,"predawn",1899-12-31 04:49:00,0.262
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,3,"midday",1899-12-31 13:00:00,0.658
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",21,3,2025,4,"midday",1899-12-31 13:01:00,0.724
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,1,"predawn",1899-12-31 05:32:00,0.884
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,2,"predawn",1899-12-31 05:34:00,0.302
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,3,"midday",1899-12-31 11:49:00,0.978
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,4,"midday",1899-12-31 11:52:00,0.548
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,1,"predawn",1899-12-31 05:46:00,2.7
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,2,"predawn",1899-12-31 05:48:00,2
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,3,"midday",1899-12-31 13:05:00,0.73
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,4,"midday",1899-12-31 13:06:00,1.1
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,1,"predawn",1899-12-31 05:14:00,0.21
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,2,"predawn",1899-12-31 05:15:00,0.24
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,3,"midday",1899-12-31 12:47:00,1.28
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",19,9,2025,4,"midday",1899-12-31 12:48:00,1.22
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,1,"predawn",1899-12-31 05:26:00,0.346
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,2,"predawn",1899-12-31 05:28:00,0.36
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,3,"midday",1899-12-31 13:43:00,0.384
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",26,1,2025,4,"midday",1899-12-31 13:45:00,0.326
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,1,"predawn",1899-12-31 05:02:00,0.32
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,2,"predawn",1899-12-31 05:03:00,0.34
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,3,"midday",1899-12-31 12:36:00,0.58
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",25,7,2025,4,"midday",1899-12-31 12:37:00,0.7
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,1,"predawn",1899-12-31 04:31:00,0.18
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,2,"predawn",1899-12-31 04:32:00,0.15
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,3,"midday",1899-12-31 13:58:00,0.69
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,5,2025,4,"midday",1899-12-31 13:59:00,1.069
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,1,"predawn",1899-12-31 04:50:00,0.3
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,2,"predawn",1899-12-31 04:51:00,0.288
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,3,"midday",1899-12-31 12:48:00,1.062
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",21,3,2025,4,"midday",1899-12-31 12:50:00,1.108
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,1,"predawn",1899-12-31 05:26:00,0.256
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,2,"predawn",1899-12-31 05:28:00,0.237
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,3,"midday",1899-12-31 12:07:00,0.786
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",22,11,2024,4,"midday",1899-12-31 12:08:00,0.78
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,1,"predawn",1899-12-31 04:37:00,0.35
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,2,"predawn",1899-12-31 04:40:00,0.3
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,3,"midday",1899-12-31 12:43:00,1.22
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",17,9,2024,4,"midday",1899-12-31 12:45:00,1.6
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:47:00,0.48
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:48:00,0.52
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 12:35:00,1.47
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 12:37:00,2.08
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:43:00,0.578
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:45:00,0.628
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 12:45:00,0.876
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 12:47:00,0.976
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:22:00,0.55
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:23:00,0.73
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:28:00,0.92
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:29:00,1.18
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:21:00,0.57
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:22:00,0.66
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:05:00,1.39
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:07:00,1.66
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 05:47:00,0.591
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 05:48:00,0.497
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 13:30:00,0.689
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 13:31:00,0.672
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 03:56:00,1.124
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 04:05:00,0.573
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 11:40:00,1.354
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 11:44:00,1.732
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,1,"predawn",1899-12-31 05:49:00,3.5
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,2,"predawn",1899-12-31 05:50:00,3.7
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,3,"midday",1899-12-31 13:18:00,4.81
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",17,9,2024,4,"midday",1899-12-31 13:19:00,4.72
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,1,"predawn",1899-12-31 03:57:00,0.39
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,2,"predawn",1899-12-31 04:00:00,0.26
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,3,"midday",1899-12-31 12:39:00,0.39
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,9,2025,4,"midday",1899-12-31 12:42:00,0.54
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,1,"predawn",1899-12-31 05:40:00,0.332
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,2,"predawn",1899-12-31 05:42:00,0.278
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,3,"midday",1899-12-31 13:22:00,0.485
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",25,1,2025,4,"midday",1899-12-31 13:23:00,0.421
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,1,"predawn",1899-12-31 05:06:00,0.32
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,2,"predawn",1899-12-31 05:07:00,0.38
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,3,"midday",1899-12-31 12:10:00,0.54
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",26,7,2025,4,"midday",1899-12-31 12:11:00,0.49
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,1,"predawn",1899-12-31 05:24:00,0.18
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,2,"predawn",1899-12-31 05:25:00,0.21
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,3,"midday",1899-12-31 12:09:00,0.68
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,5,2025,4,"midday",1899-12-31 12:11:00,0.96
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,1,"predawn",1899-12-31 06:13:00,0.389
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,2,"predawn",1899-12-31 06:14:00,0.298
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,3,"midday",1899-12-31 13:35:00,0.324
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",20,3,2025,4,"midday",1899-12-31 13:36:00,0.314
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,1,"predawn",1899-12-31 05:36:00,0.242
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,2,"predawn",1899-12-31 05:39:00,0.342
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,3,"midday",1899-12-31 13:13:00,1.358
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",23,11,2024,4,"midday",1899-12-31 13:17:00,1.019
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,1,"predawn",1899-12-31 04:41:00,0.49
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,2,"predawn",1899-12-31 04:42:00,0.97
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,3,"midday",1899-12-31 12:39:00,1.88
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",17,9,2024,4,"midday",1899-12-31 12:39:00,1.62
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,1,"predawn",1899-12-31 04:40:00,0.39
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,2,"predawn",1899-12-31 04:41:00,0.33
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,3,"midday",1899-12-31 13:03:00,1.02
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,9,2025,4,"midday",1899-12-31 13:04:00,1.24
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,1,"predawn",1899-12-31 04:53:00,0.683
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,2,"predawn",1899-12-31 04:56:00,0.485
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,3,"midday",1899-12-31 13:30:00,0.443
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",25,1,2025,4,"midday",1899-12-31 13:31:00,0.668
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,1,"predawn",1899-12-31 05:41:00,0.29
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,2,"predawn",1899-12-31 05:42:00,0.26
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,3,"midday",1899-12-31 12:41:00,0.78
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",26,7,2025,4,"midday",1899-12-31 12:44:00,0.57
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,1,"predawn",1899-12-31 05:56:00,0.37
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,2,"predawn",1899-12-31 05:57:00,0.36
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,3,"midday",1899-12-31 12:53:00,0.7
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,5,2025,4,"midday",1899-12-31 12:55:00,1.53
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,1,"predawn",1899-12-31 06:01:00,0.365
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,2,"predawn",1899-12-31 06:02:00,0.431
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,3,"midday",1899-12-31 14:12:00,0.528
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",20,3,2025,4,"midday",1899-12-31 14:13:00,0.598
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,1,"predawn",1899-12-31 05:58:00,1.072
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,2,"predawn",1899-12-31 06:00:00,0.458
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,3,"midday",1899-12-31 11:36:00,0.79
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",23,11,2024,4,"midday",1899-12-31 11:40:00,1.785
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",13,9,2024,1,"predawn",1899-12-31 06:04:00,0.37
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",13,9,2024,2,"predawn",1899-12-31 06:04:00,0.41
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",13,9,2024,3,"midday",1899-12-31 12:23:00,2.81
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",13,9,2024,4,"midday",1899-12-31 12:25:00,3.7
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",19,9,2025,1,"predawn",1899-12-31 05:26:00,0.21
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",19,9,2025,2,"predawn",1899-12-31 05:27:00,0.21
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",19,9,2025,3,"midday",1899-12-31 12:32:00,1.42
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",19,9,2025,4,"midday",1899-12-31 12:33:00,1.67
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",27,1,2025,1,"predawn",1899-12-31 05:10:00,0.315
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",27,1,2025,2,"predawn",1899-12-31 05:11:00,0.388
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",27,1,2025,3,"midday",1899-12-31 12:10:00,1.033
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",27,1,2025,4,"midday",1899-12-31 12:11:00,1.258
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",25,7,2025,1,"predawn",1899-12-31 04:38:00,0.32
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",25,7,2025,2,"predawn",1899-12-31 04:39:00,0.51
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",25,7,2025,3,"midday",1899-12-31 13:03:00,0.78
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",25,7,2025,4,"midday",1899-12-31 13:04:00,0.88
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",22,5,2025,1,"predawn",1899-12-31 05:22:00,0.189
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",22,5,2025,2,"predawn",1899-12-31 05:24:00,0.22
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",22,5,2025,3,"midday",1899-12-31 13:46:00,0.56
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",22,5,2025,4,"midday",1899-12-31 13:47:00,0.7
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",20,3,2025,1,"predawn",1899-12-31 06:04:00,0.349
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",20,3,2025,2,"predawn",1899-12-31 06:04:00,0.289
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",20,3,2025,3,"midday",1899-12-31 14:15:00,0.346
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",20,3,2025,4,"midday",1899-12-31 14:16:00,0.268
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",24,11,2024,1,"predawn",1899-12-31 05:32:00,2.242
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",24,11,2024,2,"predawn",1899-12-31 05:36:00,2.381
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",24,11,2024,3,"midday",1899-12-31 11:42:00,3.465
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",24,11,2024,4,"midday",1899-12-31 11:45:00,3.66
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",14,9,2024,1,"predawn",1899-12-31 04:54:00,0.94
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",14,9,2024,2,"predawn",1899-12-31 04:55:00,0.8
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",14,9,2024,3,"midday",1899-12-31 12:50:00,2.84
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",14,9,2024,4,"midday",1899-12-31 12:51:00,2.64
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,1,"predawn",1899-12-31 04:41:00,0.37
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,2,"predawn",1899-12-31 04:42:00,0.25
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,3,"midday",1899-12-31 12:35:00,1.73
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",19,9,2025,4,"midday",1899-12-31 12:36:00,1.98
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,1,"predawn",1899-12-31 04:37:00,0.521
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,2,"predawn",1899-12-31 04:39:00,0.632
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,3,"midday",1899-12-31 13:02:00,1.365
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",26,1,2025,4,"midday",1899-12-31 13:03:00,1.132
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,1,"predawn",1899-12-31 05:39:00,0.49
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,2,"predawn",1899-12-31 05:40:00,0.94
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,3,"midday",1899-12-31 12:11:00,0.87
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",25,7,2025,4,"midday",1899-12-31 12:12:00,0.57
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,1,"predawn",1899-12-31 04:41:00,0.61
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,2,"predawn",1899-12-31 04:43:00,0.45
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,3,"midday",1899-12-31 13:48:00,1.07
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,5,2025,4,"midday",1899-12-31 13:50:00,1.36
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,1,"predawn",1899-12-31 05:09:00,0.392
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,2,"predawn",1899-12-31 05:11:00,0.364
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,3,"midday",1899-12-31 13:17:00,0.496
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",21,3,2025,4,"midday",1899-12-31 13:18:00,0.648
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,1,"predawn",1899-12-31 05:31:00,0.335
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,2,"predawn",1899-12-31 05:37:00,0.227
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,3,"midday",1899-12-31 12:44:00,3.619
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",22,11,2024,4,"midday",1899-12-31 12:50:00,2.838
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",14,9,2024,1,"predawn",1899-12-31 05:28:00,0.88
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",14,9,2024,2,"predawn",1899-12-31 05:29:00,1.07
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",14,9,2024,3,"midday",1899-12-31 13:13:00,2.41
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",14,9,2024,4,"midday",1899-12-31 13:14:00,2.15

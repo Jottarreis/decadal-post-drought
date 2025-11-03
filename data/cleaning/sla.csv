@@ -1,0 +1,331 @@
+"code","plot","subplot","id","family","genus","species","leaf","day","month","year","sla"
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",1,21,9,2025,131.892280071813
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",2,21,9,2025,128.342105263158
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",3,21,9,2025,140.903743315508
+"4_70","Control",4,70,"Fabaceae",NA,"Fabaceae",4,21,9,2025,132.867741935484
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,60.3752556237219
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,82.8772663877266
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,84.0727728983689
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,76.5251889168766
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,400.988155668359
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,57.0846256092158
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,82.5792474344356
+"4_107","Control",4,107,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,85.8701684836472
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,139.543689320388
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,132.244498777506
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,129.582834331337
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,125.656500802568
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,145.713947990544
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,168.786833855799
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,144.853976531943
+"5_119","Control",5,119,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,130.627802690583
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",1,21,9,2024,190.658291457286
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",2,21,9,2024,186.844036697248
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",1,21,9,2025,179.515254237288
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",2,21,9,2025,185.970873786408
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",3,21,9,2025,178.864734299517
+"6_187","Control",6,187,"Coulaceae","Minquartia Aubl.","Minquartia guianensis Aubl.",4,21,9,2025,194.967346938776
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,21,9,2024,177.543103448276
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,21,9,2024,158.569306930693
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,21,9,2024,172.851674641148
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,21,9,2024,177.663414634146
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,22,9,2025,221.371287128713
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,22,9,2025,206.654804270463
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,22,9,2025,219.158192090395
+"6_177","Control",6,177,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,22,9,2025,196.228215767635
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,22,9,2025,198.3125
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,22,9,2025,227.824561403509
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,22,9,2025,191.107476635514
+"6_175","Control",6,175,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,22,9,2025,204.940740740741
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2024,123.091412742382
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2024,116.165584415584
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2024,144.167259786477
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2024,137.169278996865
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2025,269.678947368421
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2025,163.257261410788
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2025,141.304347826087
+"6_190","Control",6,190,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2025,92.7850162866449
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,106.136363636364
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,93.7379182156134
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,92.7420454545454
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,126.543548387097
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,132.745535714286
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,138.124015748031
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,132.476868327402
+"6_204","Control",6,204,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,130.597063621533
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2024,193.389423076923
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2024,175.728346456693
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2024,185.686567164179
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2024,194.59217877095
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2025,273.801047120419
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2025,198.221774193548
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2025,196.339869281046
+"6_188","Control",6,188,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2025,235.707423580786
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2024,169.929577464789
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2024,210.598662207358
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2024,200.378504672897
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2024,172.694063926941
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2025,249.315068493151
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2025,246.868131868132
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2025,209.450184501845
+"6_214","Control",6,214,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2025,202.129032258064
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2024,133.846153846154
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2024,122.590308370044
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2024,162.685393258427
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2024,140.105571847507
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2025,174.465189873418
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2025,186.116129032258
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2025,134.723014256619
+"15_268","Control",15,268,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2025,135.198135198135
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,16,9,2024,127.505208333333
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,16,9,2024,135.864285714286
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,16,9,2024,146.796992481203
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,16,9,2024,166.923913043478
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,205.796460176991
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,194.024
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,214.461538461538
+"17_411","Control",17,411,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,197.689655172414
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,22,9,2024,102.470588235294
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,23,9,2024,93.7032967032967
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,24,9,2024,98.1490514905149
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,25,9,2024,97.1708860759494
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2025,164.466101694915
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2025,164.669527896996
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2025,159.322033898305
+"17_409","Control",17,409,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2025,115.110294117647
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,16,9,2024,132.116161616162
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,16,9,2024,171.563636363636
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,16,9,2024,120.782608695652
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,16,9,2024,119.569565217391
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,176.819512195122
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,167.180887372014
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,177.05298013245
+"25_854","Control",25,854,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,185.702702702703
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2024,140.760563380282
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2024,135.386363636364
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2024,137.589743589744
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2024,115.096916299559
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,126.317857142857
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,155.187969924812
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,153.707317073171
+"26_869","Control",26,869,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,146.986440677966
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,109.34269005848
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,147.53125
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,138.52972972973
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,94.9298245614035
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,152.870646766169
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,184.202166064982
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,170.97233201581
+"26_876","Control",26,876,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,175.686991869919
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,21,9,2024,209.441176470588
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,21,9,2024,155.947368421053
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,21,9,2024,120.351063829787
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,21,9,2024,238.340740740741
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,22,9,2025,178.975369458128
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,22,9,2025,223.275862068966
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,22,9,2025,226.611510791367
+"26_898","Control",26,898,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,22,9,2025,177.213389121339
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",1,21,9,2025,179.493927125506
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",2,21,9,2025,157.759541984733
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",3,21,9,2025,169.105485232068
+"35_973","Control",35,973,"Euphorbiaceae","Sagotia Baill.","Sagotia racemosa Baill.",4,21,9,2025,158.974358974359
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,21,9,2024,200.469879518072
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,21,9,2024,153.452905811623
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,21,9,2024,227.158102766798
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,21,9,2024,192.14798206278
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,21,9,2025,219.359307359307
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,21,9,2025,242.756923076923
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,21,9,2025,260.87982832618
+"35_922","Control",35,922,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,21,9,2025,249.21568627451
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,14,9,2024,169.271794871795
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,14,9,2024,180.25
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,16,9,2024,181.544061302682
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,16,9,2024,186.110714285714
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,22,9,2025,325.876288659794
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,22,9,2025,178.435028248588
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,22,9,2025,161.53125
+"55_631","Control",55,631,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,22,9,2025,132.924187725632
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,22,9,2025,19.4440476190476
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,22,9,2025,181.136363636364
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,22,9,2025,224.94
+"76_617","Control",76,617,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,22,9,2025,198.226666666667
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",1,22,9,2025,146.149825783972
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",2,22,9,2025,159.685430463576
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",3,22,9,2025,145.957746478873
+"76_632","Control",76,632,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",4,22,9,2025,159.520504731861
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",1,21,9,2024,155.94921875
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",2,21,9,2024,90.5663716814159
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",3,21,9,2024,58.3565107458913
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",4,21,9,2024,50.0168776371308
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",1,22,9,2025,161.198492462312
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",2,22,9,2025,166.601593625498
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",3,22,9,2025,158.125581395349
+"15_1973","Treatment",15,1973,"Sapotaceae","Pouteria Aubl.","Pouteria caimito (Ruiz & Pav.) Radlk.",4,22,9,2025,165.926605504587
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,16,9,2024,125.979591836735
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,16,9,2024,133.995468277946
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,16,9,2024,95.7829614604462
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,16,9,2024,110.400302114804
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,173.825831702544
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,168.539325842697
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,172.736607142857
+"16_4785","Treatment",16,4785,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,172.116838487973
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,21,9,2024,126.417495029821
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,21,9,2024,184.87675070028
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,21,9,2024,130.841463414634
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,21,9,2024,126.368613138686
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,22,9,2025,354.215789473684
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,22,9,2025,490.435643564356
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,22,9,2025,303.913265306122
+"16_4791","Treatment",16,4791,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,22,9,2025,303.979381443299
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2025,154.409340659341
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2025,154.481751824818
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2025,158.785714285714
+"18_4835","Treatment",18,4835,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2025,172.828877005348
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",1,21,9,2024,152.273333333333
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",2,21,9,2024,132.019656019656
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",3,21,9,2024,153.960113960114
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",4,21,9,2024,138.725806451613
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",1,21,9,2025,164.193704600484
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",2,21,9,2025,172.152284263959
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",3,21,9,2025,185.604545454545
+"18_4843","Treatment",18,4843,"Chrysobalanaceae","Licania Aubl.","Licania sp.",4,21,9,2025,166.00956937799
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2025,170.016304347826
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2025,163.351620947631
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2025,160.575596816976
+"22_4888","Treatment",22,4888,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2025,145.06228956229
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,22,9,2025,148.539130434783
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,22,9,2025,134.72625698324
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,22,9,2025,122.184210526316
+"22_4907","Treatment",22,4907,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,22,9,2025,145.170955882353
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,21,9,2024,198.860465116279
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,21,9,2024,211.081196581197
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,21,9,2024,256.302752293578
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,21,9,2024,204.426116838488
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,21,9,2025,248.281914893617
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,21,9,2025,230.494444444444
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,21,9,2025,244.77037037037
+"23_4923","Treatment",23,4923,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,21,9,2025,223.060747663551
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",1,22,9,2025,197.496212121212
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",2,22,9,2025,209.25
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",3,22,9,2025,189.5
+"23_4928","Treatment",23,4928,"Chrysobalanaceae","Licania Aubl.","Licania canescens Benoist",4,22,9,2025,196.445901639344
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,102.50099009901
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,97.5295315682281
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,86.3821571238349
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,110.631067961165
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,128.223255813954
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,118.903677758319
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,131.988130563798
+"24_4949","Treatment",24,4949,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,130.853006681514
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,21,9,2024,165.151898734177
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,21,9,2024,166.929487179487
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,21,9,2024,180.0625
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,21,9,2024,166.233050847458
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,22,9,2025,212.890756302521
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,22,9,2025,177.352601156069
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,22,9,2025,189.652317880795
+"24_4957","Treatment",24,4957,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,22,9,2025,193.956896551724
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,21,9,2024,200.328125
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,21,9,2024,168.491954022988
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,21,9,2024,119.303605313093
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,21,9,2024,144.817777777778
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",1,21,9,2025,192.575
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",2,21,9,2025,199.150837988827
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",3,21,9,2025,181.991825613079
+"25_4972","Treatment",25,4972,"Chrysobalanaceae","Parinari Aubl.","Parinari excelsa Sabine",4,21,9,2025,183.756613756614
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2024,191.859327217125
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2024,169.305128205128
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2024,146.165242165242
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2024,158.398753894081
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",1,21,9,2025,209.021806853583
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",2,21,9,2025,220.803773584906
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",3,21,9,2025,219.094488188976
+"25_4980","Treatment",25,4980,"Violaceae","Rinorea Aubl.","Rinorea guianensis Aubl.",4,21,9,2025,205.015337423313
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,16,9,2024,131.631736526946
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,16,9,2024,120.1
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,16,9,2024,148.388888888889
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,16,9,2024,125.86
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,190.708333333333
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,174.335483870968
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,164.295302013423
+"26_4654","Treatment",26,4654,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,164.421052631579
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2024,155.172727272727
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2024,141.087557603687
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2024,138.154589371981
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2024,105.093869731801
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",1,21,9,2025,178.035211267606
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",2,21,9,2025,161.580152671756
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",3,21,9,2025,181.568345323741
+"26_4658","Treatment",26,4658,"Melastomataceae","Mouriri Aubl.","Mouriri brachyanthera Ducke",4,21,9,2025,165.34
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",1,22,9,2025,234.964705882353
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",2,22,9,2025,228.515151515152
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",3,22,9,2025,246.577319587629
+"35_1190","Treatment",35,1190,"Apocynaceae","Aspidosperma Mart. & Zucc.","Aspidosperma sp.",4,22,9,2025,255.378787878788
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,114.352182539683
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,135.37084398977
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,119.778378378378
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,107.018281535649
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,148.982847341338
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,149.103846153846
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,147.401
+"36_1223","Treatment",36,1223,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,147.847593582888
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,145.006329113924
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,132.18
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,141.788051209104
+"37_4736","Treatment",37,4736,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,131.955017301038
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,21,9,2024,111.512903225806
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,21,9,2024,115.655063291139
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,21,9,2024,138.058201058201
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,21,9,2024,140.957692307692
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,22,9,2025,156.505102040816
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,22,9,2025,149.533333333333
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,22,9,2025,132.552380952381
+"37_4729","Treatment",37,4729,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,22,9,2025,140.346153846154
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",1,21,9,2024,127.673031026253
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",2,21,9,2024,167.139931740614
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",3,21,9,2024,161.395061728395
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",4,21,9,2024,137.958762886598
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",1,21,9,2025,169.263852242744
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",2,21,9,2025,159.827309236948
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",3,21,9,2025,164.112970711297
+"39_3196","Treatment",39,3196,"Chrysobalanaceae","Licania Aubl.","Licania sp.",4,21,9,2025,171.283185840708
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,94.3528505392912
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,105.128205128205
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,96.6109979633401
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,86.9138321995465
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,112.029213483146
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,113.344208809135
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,110.215425531915
+"39_1097","Treatment",39,1097,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,117.572530864198
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,21,9,2024,146.593922651934
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,21,9,2024,144.207692307692
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,21,9,2024,135.048442906574
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,21,9,2024,132.5
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",1,22,9,2025,129.813131313131
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",2,22,9,2025,150.700564971751
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",3,22,9,2025,134.85046728972
+"39_3190","Treatment",39,3190,"Burseraceae","Protium Burm.f.","Protium heptaphyllum (Aubl.) Marchand",4,22,9,2025,126.564444444444
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,21,9,2024,121.446428571429
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,21,9,2024,100.226480836237
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,21,9,2024,126.961340206186
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,21,9,2024,101.113043478261
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",1,22,9,2025,173.7004048583
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",2,22,9,2025,169.07556675063
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",3,22,9,2025,161.008032128514
+"54_237","Treatment",54,237,"Sapotaceae","Pouteria Aubl.","Pouteria guianensis Aubl.",4,22,9,2025,172.987179487179
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",1,16,9,2024,141.933920704846
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",2,16,9,2024,121.205714285714
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",3,16,9,2024,146.267716535433
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",4,16,9,2024,142.81
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",1,21,9,2025,175.719901719902
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",2,21,9,2025,172.260330578512
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",3,21,9,2025,178.542735042735
+"85_704","Treatment",85,704,"Myrtaceae","Myrcia DC.","Myrcia sp.",4,21,9,2025,188.944055944056
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,16,9,2024,175.844720496894
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,16,9,2024,129.01703163017
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,16,9,2024,152.911439114391
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,16,9,2024,207.078947368421
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",1,21,9,2025,201.274509803922
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",2,21,9,2025,197.134615384615
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",3,21,9,2025,148.844
+"87_745","Treatment",87,745,"Lecythidaceae","Lecythis Loefl.","Lecythis idatimon Aubl.",4,21,9,2025,192.106060606061

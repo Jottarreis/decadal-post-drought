@@ -1,0 +1,80 @@
+"plot","code","species","year","month","gsmin_axis_mean","gsmin_mean_mean"
+"Control","15_268","Mouriri brachyanthera Ducke","2025",9,1.07904211635,1.117407098
+"Control","17_409","Mouriri brachyanthera Ducke","2024",9,1.31225611625,1.35103328625
+"Control","17_409","Mouriri brachyanthera Ducke","2025",9,1.321675054,-0.7391643409
+"Control","17_411","Lecythis idatimon Aubl.","2024",9,1.4657124865,1.512094649
+"Control","17_411","Lecythis idatimon Aubl.","2025",9,1.12697231095,1.257166904
+"Control","25_854","Lecythis idatimon Aubl.","2024",9,0.8200100933,0.81046231795
+"Control","25_854","Lecythis idatimon Aubl.","2025",9,2.1166565825,1.938333942
+"Control","26_869","Lecythis idatimon Aubl.","2024",9,0.63247326835,0.65916735185
+"Control","26_869","Lecythis idatimon Aubl.","2025",9,4.1330225925,4.0396434075
+"Control","26_876","Pouteria guianensis Aubl.","2024",9,0.8236048364,0.86393853815
+"Control","26_876","Pouteria guianensis Aubl.","2025",9,2.9552473965,1.126712221
+"Control","26_898","Protium heptaphyllum (Aubl.) Marchand","2024",9,2.710568167,2.273714315
+"Control","26_898","Protium heptaphyllum (Aubl.) Marchand","2025",9,4.732569547,4.5636520895
+"Control","35_922","Licania canescens Benoist","2024",9,3.2534232345,3.7446545345
+"Control","35_922","Licania canescens Benoist","2025",9,14.160789885,5.4911244155
+"Control","35_973","Sagotia racemosa Baill.","2025",9,1.5919077145,0.78672247745
+"Control","4_107","Pouteria guianensis Aubl.","2024",9,1.2243615364,1.17322783645
+"Control","4_107","Pouteria guianensis Aubl.","2025",9,2.5718291085,2.090402627
+"Control","4_70","Fabaceae","2025",9,1.03633937455,0.996141541
+"Control","55_631","Licania canescens Benoist","2024",9,1.9751437935,2.0346480195
+"Control","55_631","Licania canescens Benoist","2025",9,12.682307135,15.64817643
+"Control","5_119","Pouteria guianensis Aubl.","2024",9,2.6148731165,2.697600872
+"Control","5_119","Pouteria guianensis Aubl.","2025",9,2.523832711,2.0675397635
+"Control","6_175","Licania canescens Benoist","2025",9,3.9540083985,4.8611598595
+"Control","6_177","Licania canescens Benoist","2024",9,3.056837338,3.126917773
+"Control","6_177","Licania canescens Benoist","2025",9,3.972482176,5.578279293
+"Control","6_187","Minquartia guianensis Aubl.","2024",9,0.86425937345,0.91699165685
+"Control","6_187","Minquartia guianensis Aubl.","2025",9,2.071842102,0.0530001320000001
+"Control","6_188","Rinorea guianensis Aubl.","2024",9,1.16347561935,1.3139981095
+"Control","6_188","Rinorea guianensis Aubl.","2025",9,2.176831748,2.2511587535
+"Control","6_190","Mouriri brachyanthera Ducke","2024",9,1.654431123,1.721904608
+"Control","6_190","Mouriri brachyanthera Ducke","2025",9,1.26815698275,1.30859269025
+"Control","6_204","Pouteria guianensis Aubl.","2024",9,2.0634229575,1.8930304445
+"Control","6_204","Pouteria guianensis Aubl.","2025",9,1.6092252015,1.303153808
+"Control","6_214","Rinorea guianensis Aubl.","2024",9,1.6917384685,1.788313503
+"Control","6_214","Rinorea guianensis Aubl.","2025",9,2.191494122,2.3061887655
+"Control","76_617","Parinari excelsa Sabine","2025",9,4.7457331705,5.904323865
+"Control","76_632","Pouteria caimito (Ruiz & Pav.) Radlk.","2024",9,1.984041634,2.0315385345
+"Control","76_632","Pouteria caimito (Ruiz & Pav.) Radlk.","2025",9,7.5422475315,7.2856272045
+"Treatment","15_1973","Pouteria caimito (Ruiz & Pav.) Radlk.","2024",9,1.6557772283,1.74720031125
+"Treatment","15_1973","Pouteria caimito (Ruiz & Pav.) Radlk.","2025",9,6.4359009065,4.141622135
+"Treatment","16_4785","Lecythis idatimon Aubl.","2024",9,1.320652693,1.3246807725
+"Treatment","16_4785","Lecythis idatimon Aubl.","2025",9,1.221536317,1.1992648695
+"Treatment","16_4791","Parinari excelsa Sabine","2024",9,2.399265476,2.336936309
+"Treatment","16_4791","Parinari excelsa Sabine","2025",9,3.7088758285,2.8489716765
+"Treatment","18_4835","Pouteria guianensis Aubl.","2025",9,2.8943442445,2.569493222
+"Treatment","18_4843","Licania sp.","2024",9,2.6545948775,3.191657731
+"Treatment","18_4843","Licania sp.","2025",9,1.433760772,1.42390062
+"Treatment","22_4888","Mouriri brachyanthera Ducke","2025",9,1.3833539275,1.4171723475
+"Treatment","22_4907","Parinari excelsa Sabine","2025",9,2.689300678,2.1759913925
+"Treatment","23_4923","Licania canescens Benoist","2024",9,3.2877378135,3.1508887675
+"Treatment","23_4923","Licania canescens Benoist","2025",9,8.366952402,6.3720161125
+"Treatment","23_4928","Licania canescens Benoist","2025",9,2.8600396175,3.1281161915
+"Treatment","24_4949","Pouteria guianensis Aubl.","2024",9,1.457054173,1.5490700895
+"Treatment","24_4949","Pouteria guianensis Aubl.","2025",9,1.573284943,1.36906089
+"Treatment","24_4957","Protium heptaphyllum (Aubl.) Marchand","2024",9,0.86501084125,0.8885537235
+"Treatment","24_4957","Protium heptaphyllum (Aubl.) Marchand","2025",9,1.50320389325,1.4334979125
+"Treatment","25_4972","Parinari excelsa Sabine","2024",9,2.328688466,2.3786601365
+"Treatment","25_4972","Parinari excelsa Sabine","2025",9,1.79279593,1.7101610555
+"Treatment","25_4980","Rinorea guianensis Aubl.","2024",9,1.78549365,1.527810649
+"Treatment","25_4980","Rinorea guianensis Aubl.","2025",9,1.384830801,1.3571015295
+"Treatment","26_4654","Lecythis idatimon Aubl.","2024",9,2.4291499935,2.4362587175
+"Treatment","26_4654","Lecythis idatimon Aubl.","2025",9,1.745261013,1.6522466805
+"Treatment","26_4658","Mouriri brachyanthera Ducke","2025",9,1.799160467,2.3883249805
+"Treatment","35_1190","Aspidosperma sp.","2025",9,3.5846853225,2.9762874235
+"Treatment","36_1223","Pouteria guianensis Aubl.","2024",9,1.1921924055,1.256836876
+"Treatment","36_1223","Pouteria guianensis Aubl.","2025",9,2.943447883,2.453477429
+"Treatment","37_4729","Protium heptaphyllum (Aubl.) Marchand","2024",9,1.374482101,1.4367837585
+"Treatment","37_4729","Protium heptaphyllum (Aubl.) Marchand","2025",9,2.3144043365,2.21406196
+"Treatment","37_4736","Pouteria guianensis Aubl.","2025",9,2.336907562,2.0940610125
+"Treatment","39_1097","Pouteria guianensis Aubl.","2024",9,1.1730076184,1.1653116727
+"Treatment","39_1097","Pouteria guianensis Aubl.","2025",9,2.5855105715,1.3479235525
+"Treatment","39_3190","Protium heptaphyllum (Aubl.) Marchand","2025",9,1.672883808,1.5958541125
+"Treatment","39_3196","Licania sp.","2025",9,1.1603627912,0.9713813353
+"Treatment","54_237","Pouteria guianensis Aubl.","2024",9,0.65978477295,0.7305621947
+"Treatment","54_237","Pouteria guianensis Aubl.","2025",9,0.8384939755,0.89443983595
+"Treatment","85_704","Myrcia sp.","2024",9,1.1727237525,1.1880916325
+"Treatment","85_704","Myrcia sp.","2025",9,3.903214394,2.0679043475
+"Treatment","87_745","Lecythis idatimon Aubl.","2025",9,1.35712181335,2.586017955
